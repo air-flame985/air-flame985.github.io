@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'assets' / 'nav-emblems-svg'
+OUT = ROOT / 'site-media' / 'nav-emblems-svg'
 OUT.mkdir(parents=True, exist_ok=True)
 source = cv2.imdecode(np.fromfile(str(ROOT / 'reference/source/DXTR-Denimals.jpg'), dtype=np.uint8), cv2.IMREAD_COLOR)
 crops = {'projects': (240, 30, 363, 181), 'blog': (375, 205, 550, 370), 'github': (387, 1063, 540, 1220)}

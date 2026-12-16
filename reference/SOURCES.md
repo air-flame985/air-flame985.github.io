@@ -5,7 +5,7 @@
 | `source/logos-01.mp4` | 反方向的梦，《LOGOS-01 · 存在（动态效果）》[原帖](https://www.xiaohongshu.com/discovery/item/6a98f3ae00000000280310dc) | 在约 0.6 秒、6.9 秒取两张帧图，经 SVG 裁切和遮罩用于开场星球和最终场景。 |
 | `source/event-title-full.png` | 原工作区的同名参考图 | 个人图标取人物姿态与辅助几何线条，手绘遮挡部分，移除字和背景。 |
 | `source/DXTR-Denimals.jpg` | 原工作区 `DXTR - Denimals.jpg` | 从黑白图案集中提取项目、GitHub 外圈与博客的轮廓，转为透明 SVG。 |
-| Feather `github.svg` | [Feather 项目源文件](https://github.com/feathericons/feather/blob/main/icons/github.svg)，MIT | 中央小猫替换参考图纹章中的蜜蜂。许可随 [图标文件](../assets/nav-emblems-svg/LICENSE-feather.txt) 保留。 |
+| Feather `github.svg` | [Feather 项目源文件](https://github.com/feathericons/feather/blob/main/icons/github.svg)，MIT | 中央小猫替换参考图纹章中的蜜蜂。许可随 [图标文件](../site-media/nav-emblems-svg/LICENSE-feather.txt) 保留。 |
 
 文字 `UNIVERSE`、`ESTABLISH`、`PolyMe` 由本机衬线字体转为路径。仓库不分发字体文件。原视频、截图、对应帧和图标参考图属于第三方素材，本项目没有为这些素材授予新的分发许可。公开分享前需确认对应素材的授权范围。
 

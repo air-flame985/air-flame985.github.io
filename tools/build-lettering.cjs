@@ -21,5 +21,5 @@ const markup=`<g id="lettering">
 </g>`;
 const file=path.join(root,'index.html');const html=fs.readFileSync(file,'utf8');
 fs.writeFileSync(file,html.replace(/<!-- lettering:start -->[\s\S]*?<!-- lettering:end -->/,'<!-- lettering:start -->\n'+markup+'\n<!-- lettering:end -->'));
-fs.writeFileSync(path.join(root,'assets','lettering.svg'),`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1348 720">${markup}</svg>`);
+fs.writeFileSync(path.join(root,'site-media','lettering.svg'),`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1348 720">${markup}</svg>`);
 console.log('Outlined UNIVERSE, ESTABLISH, PolyMe as SVG paths.');

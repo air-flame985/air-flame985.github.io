@@ -16,7 +16,7 @@ npm run dev
 npm run check
 ```
 
-静态托管时，用项目根目录作为站点根目录。页面运行只需 `index.html`、`style.css`、`scene.js`、`navigation-motion.js` 和 `assets/` 中页面引用的文件。
+静态托管时，用项目根目录作为站点根目录。页面运行只需 `index.html`、`style.css`、`scene.js`、`navigation-motion.js` 和 `site-media/` 中页面引用的文件。
 
 ## 画面与交互
 
@@ -37,7 +37,7 @@ polyme-opening/
 ├── navigation-motion.js              鼠标视差、方向感应和权限处理
 ├── server.mjs                        本地静态预览服务
 ├── package.json                      运行和语法检查命令
-├── assets/
+├── site-media/
 │   ├── material-atlas.jpg            约 6.9 秒帧，用于最终场景材质
 │   ├── moon-atlas.jpg                约 0.6 秒帧，用于开场星球
 │   ├── lettering.svg                 可复用的三组文字路径

@@ -896,7 +896,10 @@
     startTransition(rect);
   });
 
-  backBtn.addEventListener('click',()=>{if(document.referrer===new URL('./',location.href).href||document.referrer===new URL('./index.html',location.href).href) history.back();else location.replace('./')});
+  backBtn.addEventListener('click', () => {
+    const home = location.protocol === 'file:' ? './index.html' : './';
+    location.replace(home);
+  });
 
   replayBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'instant' });

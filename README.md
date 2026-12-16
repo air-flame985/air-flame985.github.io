@@ -58,6 +58,16 @@ polyme-opening/
 └── tools/                            字形和图标处理脚本
 ```
 
+## 个人时间线
+
+从首页选择「个人」进入 [personal.html](./personal.html)。点击左上角 PolyMe 或按 Esc 返回首页。可以通过编号、滚轮、拖动和左右方向键切换经历。
+
+- 在 `personal.js` 开头的 `stories` 中编辑四段经历。镜头位置按四个节点配置。
+- `personal.css` 控制版式，`personal.js` 中的 `silver`、`gold`、`frost` 控制画面配色。
+- `site-media/personal/atlas.js` 只在个人页加载，内含由本地「众生行记」普通关改编的 Canvas 渲染代码、场景数据和贴图。无需另外启动素材服务器。
+
+原渲染代码的[许可说明](./site-media/personal/LICENSE)仅覆盖原创前端代码。第三方美术和动画数据未包含在 MIT 授权中，公开部署或分发前请确认相关授权。
+
 ## 改动位置
 
 入口在 `index.html`，字标在 `scene.js`。入场时间、图标缩放及光晕在 `scene.css`，视差强度和方向感应在 `navigation-motion.js`。独立的 SVG 图标可以直接编辑。需要重新生成时，见 [素材与生成说明](reference/SOURCES.md)。

@@ -1,1 +1,1 @@
-{"name":"being-opening","private":true,"version":"1.0.0","scripts":{"dev":"node server.mjs","start":"node server.mjs","check":"node --check scene.js && node --check navigation-motion.js && node --check blog-passage.js && node --check server.mjs"}}
+{"name":"being-opening","private":true,"version":"1.0.0","scripts":{"dev":"node server.mjs","start":"node server.mjs","check":"node --check projects.js && node --check scene.js && node --check navigation-motion.js && node --check blog-passage.js && node --check server.mjs"}}

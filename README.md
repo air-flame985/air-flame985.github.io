@@ -16,7 +16,7 @@ npm run dev
 npm run check
 ```
 
-静态托管时，用项目根目录作为站点根目录。页面运行只需 `index.html`、`style.css`、`scene.js`、`navigation-motion.js` 和 `site-media/` 中页面引用的文件。
+静态托管时，用项目根目录作为站点根目录。保留根目录中的 HTML、CSS、浏览器端 JS 和 site-media/。
 
 ## 画面与交互
 
@@ -31,9 +31,13 @@ npm run check
 ```text
 polyme-opening/
 ├── README.md                         项目说明、运行和目录
-├── index.html                        场景 SVG、文字路径、四个入口
+├── index.html                        主页和四个入口
 ├── style.css                         开场时序、光晕与响应式布局
-├── scene.js                          星形路径、玻璃切面和动画状态
+├── scene.js                          两页共用的场景 SVG、字标和玻璃切面
+├── scene.css                         共用场景动画和入口样式
+├── projects.html                     四个项目和详情弹窗
+├── projects.css                      项目页布局、背景过渡和卡片动效
+├── projects.js                       徽章过渡、双螺旋和项目交互
 ├── navigation-motion.js              鼠标视差、方向感应和权限处理
 ├── server.mjs                        本地静态预览服务
 ├── package.json                      运行和语法检查命令
@@ -56,4 +60,4 @@ polyme-opening/
 
 ## 改动位置
 
-入口与文字在 `index.html`。入场时间、图标缩放及光晕在 `style.css`，视差强度和方向感应在 `navigation-motion.js`。独立的 SVG 图标可以直接编辑。需要重新生成时，见 [素材与生成说明](reference/SOURCES.md)。
+入口在 `index.html`，字标在 `scene.js`。入场时间、图标缩放及光晕在 `scene.css`，视差强度和方向感应在 `navigation-motion.js`。独立的 SVG 图标可以直接编辑。需要重新生成时，见 [素材与生成说明](reference/SOURCES.md)。

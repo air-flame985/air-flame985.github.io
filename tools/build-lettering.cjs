@@ -19,7 +19,7 @@ const markup=`<g id="lettering">
  </g>
  <g class="brand-lettering" fill="#f0ede3"><path id="polyme-lettering" aria-label="PolyMe" d="${outlined('PolyMe',serif,34,1.25,674,491)}"/></g>
 </g>`;
-const file=path.join(root,'index.html');const html=fs.readFileSync(file,'utf8');
+const file=path.join(root,'scene.js');const html=fs.readFileSync(file,'utf8');
 fs.writeFileSync(file,html.replace(/<!-- lettering:start -->[\s\S]*?<!-- lettering:end -->/,'<!-- lettering:start -->\n'+markup+'\n<!-- lettering:end -->'));
 fs.writeFileSync(path.join(root,'site-media','lettering.svg'),`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1348 720">${markup}</svg>`);
 console.log('Outlined UNIVERSE, ESTABLISH, PolyMe as SVG paths.');
